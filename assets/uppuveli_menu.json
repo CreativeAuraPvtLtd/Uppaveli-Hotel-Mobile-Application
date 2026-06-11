@@ -1,0 +1,208 @@
+{
+  "restaurant": "Uppuveli",
+  "menu_type": "In-Room Dining Menu",
+  "currency": "LKR",
+  "service_charge": 10,
+  "notes": "All prices are subject to 10% service charge & applicable government taxes",
+  "categories": [
+    {
+      "category": "International Flavored",
+      "items": [
+        {
+          "id": "int_001",
+          "name": "Cajun Chicken Breast",
+          "description": "Cheese-willed mushroom stuffed chicken Breast-potato puree- butter poached garden vegetables-mushroom volute",
+          "price": 3950.0
+        },
+        {
+          "id": "int_002",
+          "name": "Lates Calcarifer",
+          "description": "Barramundi fish-potato puree-antipasto vegetable-lemon volute-onion marmalade.",
+          "price": 4750.0
+        },
+        {
+          "id": "int_003",
+          "name": "Flank Steak",
+          "description": "Country beef-potato puree-port wine pepper sauce-stem beans.",
+          "price": 5250.0
+        },
+        {
+          "id": "int_004",
+          "name": "Pepper Crusted Pork Chop",
+          "description": "Char grilled pork chop-served with chunk vegetable stew-garlic rice-honey mustard glazed.",
+          "price": 5200.0
+        }
+      ]
+    },
+    {
+      "category": "Pasta & Pizza",
+      "items": [
+        {
+          "id": "pasta_001",
+          "name": "Spaghetti Arrabiata",
+          "description": "Spicy tomato crème- fresh basil pesto-parmesan cheese-virgin olive oil",
+          "price": 2900.0
+        },
+        {
+          "id": "pasta_002",
+          "name": "Penne Marinara",
+          "description": "Served with penne pasta-seafood-tomato crème-fresh basil- parmesan cheese.",
+          "price": 3400.0
+        },
+        {
+          "id": "pasta_003",
+          "name": "Pasta Alfredo",
+          "description": "Choice of pasta-served with white sauce-crème cheese- dice chicken-fresh basil leaves-parmesan cheese-olive oil",
+          "price": 3400.0
+        },
+        {
+          "id": "pizza_001",
+          "name": "Hawaiian Dreese",
+          "description": "Smoked chicken-caramelized pineapple-sun dried tomato- tomato crème - double cheese-virgin olive oil.",
+          "price": 2900.0
+        },
+        {
+          "id": "pizza_002",
+          "name": "Margarita",
+          "description": "Fresh sun ripe tomato-double layer mozzarella-virgin olive oil",
+          "price": 2450.0
+        }
+      ]
+    },
+    {
+      "category": "Appetizers",
+      "items": [
+        {
+          "id": "app_001",
+          "name": "Crab Rangoon Bites",
+          "description": "Crab meat- spring vegetable-black beans soya-sesame-served with sweet chili dip.",
+          "price": 1650.0
+        },
+        {
+          "id": "app_002",
+          "name": "Farmers Market Salad",
+          "description": "",
+          "price": 1300.0,
+          "dietary": "Vegetarian"
+        },
+        {
+          "id": "app_003",
+          "name": "Hawaiian Dream",
+          "description": "Caramelized pineapple-smoked chicken-tree peppers-virgin olive oil- roasted peanut-orange vinaigrette.",
+          "price": 2700.0
+        }
+      ]
+    },
+    {
+      "category": "Soup",
+      "items": [
+        {
+          "id": "soup_001",
+          "name": "Seafood Laksa",
+          "description": "South east asian seafood soup served with coconut puree-boiled egg- chopped cilantro",
+          "price": 1980.0
+        },
+        {
+          "id": "soup_002",
+          "name": "Butternut Squash",
+          "description": "Slow baked butternut-lemongrass-shallot- garlic.",
+          "price": 1450.0
+        },
+        {
+          "id": "soup_003",
+          "name": "Soup of the Day",
+          "description": "Day special refer the waiter.",
+          "price": 1200.0
+        }
+      ]
+    },
+    {
+      "category": "Sandwich & Burger",
+      "items": [
+        {
+          "id": "sand_001",
+          "name": "Craft Burger",
+          "description": "Sesame bun-cheesy beef patty-caramelized onion- fried egg-tomato-French fries tomato dip.",
+          "price": 2950.0
+        },
+        {
+          "id": "sand_002",
+          "name": "Firebird Burger",
+          "description": "Crispy fried chicken breast-sesame bun-caramelized onion- fried egg-French fries tomato dip.",
+          "price": 2900.0
+        },
+        {
+          "id": "sand_003",
+          "name": "Sea Breeze Tuna Melt",
+          "description": "Brown bread-chunk tuna-scallion-lemon juice-refresh greens- French fries-tomato dip.",
+          "price": 3850.0
+        }
+      ]
+    },
+    {
+      "category": "Sri Lankan Special",
+      "items": [
+        {
+          "id": "sl_001",
+          "name": "Fusion Curry Bowl",
+          "description": "Long-grain rice with seasonal vegetable - onion tomato sambol, choice of curry-chicken /fish /beef /crab /prawns /pork and condiments.",
+          "price": 1900.0
+        },
+        {
+          "id": "sl_002",
+          "name": "Butter Milk Delight Kottu",
+          "description": "Flat bread mixed vegetables-seafood & egg mixed salad-chilled curry leaves puree",
+          "price": 2900.0
+        },
+        {
+          "id": "sl_003",
+          "name": "Jaffna Mutton Curry",
+          "description": "Served with char grilled paratha-green chutney-dhal fry",
+          "price": 3500.0
+        }
+      ]
+    },
+    {
+      "category": "Dessert",
+      "items": [
+        {
+          "id": "des_001",
+          "name": "Cinnamon Apple Tart",
+          "description": "Served with homemade mango ice cream and chocolate cream - honey custard",
+          "price": 1400.0
+        },
+        {
+          "id": "des_002",
+          "name": "Sri Lankan Special Double Steamed Watalappan",
+          "description": "Spiced coconut crème and jaggery - steam pudding accompanied warm sago-sugar crystal cashew nut",
+          "price": 950.0
+        },
+        {
+          "id": "des_003",
+          "name": "Rich Chocolate Marquise",
+          "description": "Served biscuit crumble and coconut macaroons with passion comport.",
+          "price": 1500.0
+        },
+        {
+          "id": "des_004",
+          "name": "Italian Classic Tiramisu",
+          "description": "Mascarpone cheese-finger biscuit-coffee crème-Kahlua-cognac",
+          "price": 1900.0
+        },
+        {
+          "id": "des_005",
+          "name": "Tropical Fresh Cut Fruit",
+          "description": "Papaya-pineapple-watermelon-banana",
+          "price": 900.0
+        },
+        {
+          "id": "des_006",
+          "name": "Homemade Ice Cream",
+          "description": "Vanilla-chocolate-strawberry and chocolate syrup",
+          "price": 950.0
+        }
+      ]
+    }
+  ],
+  "additional_info": "Wide variety of Sri Lankan and Asian dishes are available beyond the selections provided. Please contact our food and beverage service to customize your local culinary experience."
+}

@@ -1,0 +1,343 @@
+{
+  "spa_name": "THENDRAL BLISS SPA BY DSK",
+  "categories": [
+    {
+      "id": 1,
+      "category_name": "FULL BODY MASSAGE",
+      "services": [
+        {
+          "service_id": "fbm-1",
+          "name": "Ocean Drift",
+          "subtitle": "Aromatherapy Full Body Massage",
+          "description": "Let soothing scents and gentle hands melt your stress away. This full-body massage utilizes natural essential oils to relax your muscles, calm your mind, and refresh your skin. A deeply relaxing experience that leaves you feeling light, recharged, and completely at ease.",
+          "pricing": [
+            {
+              "duration": "60 Mins",
+              "price": 60.0,
+              "currency": "USD"
+            },
+            {
+              "duration": "90 Mins",
+              "price": 80.0,
+              "currency": "USD"
+            },
+            {
+              "duration": "120 Mins",
+              "price": 100.0,
+              "currency": "USD"
+            }
+          ]
+        },
+        {
+          "service_id": "fbm-2",
+          "name": "Nordic Flow",
+          "subtitle": "Swedish Massage",
+          "description": "A classic full-body massage designed to ease muscle tension and melt away stress. Using a blend of long, flowing strokes, gentle kneading, and firm circular movements, this therapy works deep into tired muscles to leave you feeling both relaxed and reenergized. Ideal for releasing stiffness and restoring balance to body and mind.",
+          "pricing": [
+            {
+              "duration": "60 Mins",
+              "price": 60.0,
+              "currency": "USD"
+            },
+            {
+              "duration": "90 Mins",
+              "price": 80.0,
+              "currency": "USD"
+            },
+            {
+              "duration": "120 Mins",
+              "price": 100.0,
+              "currency": "USD"
+            }
+          ]
+        },
+        {
+          "service_id": "fbm-3",
+          "name": "Muscle Melt",
+          "subtitle": "Deep Tissue Massage",
+          "description": "This full-body massage targets deep layers of muscle and tension through focused acupressure, long, flowing strokes, and expert forearm techniques. Enhanced with aromatic essential oils, it helps release built-up stress, ease muscle stiffness, and restore energy flow. You'll leave feeling lighter, freer, and completely at ease.",
+          "pricing": [
+            {
+              "duration": "60 Mins",
+              "price": 60.0,
+              "currency": "USD"
+            },
+            {
+              "duration": "90 Mins",
+              "price": 80.0,
+              "currency": "USD"
+            },
+            {
+              "duration": "120 Mins",
+              "price": 100.0,
+              "currency": "USD"
+            }
+          ]
+        },
+        {
+          "service_id": "fbm-4",
+          "name": "Tranquil Trio - Massage Journey",
+          "subtitle": "3 Signature Massages • 2 Hours Daily • 3 Days",
+          "description": "Embark on a blissful 3-day ritual combining our most loved full-body massages Aromatherapy, Swedish, and Deep Tissue designed to relax, renew, and restore. Each day offers 2 hours of expertly crafted treatments, blending soothing strokes, healing oils, and deep tension release. Let your body surrender to stillness and your soul return to balance.",
+          "pricing": [
+            {
+              "duration": "Per Person",
+              "price": 280.0,
+              "currency": "USD"
+            },
+            {
+              "duration": "Per Couple",
+              "price": 550.0,
+              "currency": "USD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category_name": "HEAD, NECK AND SHOULDER",
+      "services": [
+        {
+          "service_id": "hns-1",
+          "name": "Stress Away",
+          "subtitle": "Tension Release Massage",
+          "description": "A focused, powerful massage targeting the head, neck, shoulders, and back, where daily stress hides. Designed to ease tight muscles and melt away tension, this treatment brings quick relief and leaves you feeling light, calm, and recharged.",
+          "pricing": [
+            {
+              "duration": "30 Mins",
+              "price": 40.0,
+              "currency": "USD"
+            },
+            {
+              "duration": "60 Mins",
+              "price": 50.0,
+              "currency": "USD"
+            }
+          ]
+        },
+        {
+          "service_id": "hns-2",
+          "name": "Headspace Calm",
+          "subtitle": "Head Massage",
+          "description": "An excellent treatment for relieving stress, easing tension, and promoting deep relaxation. This massage focuses on the scalp, neck, and temples, using specially selected oils to support mental clarity, purification, and overall well-being. Ideal for headaches, sinus relief, and a peaceful mind.",
+          "pricing": [
+            {
+              "duration": "30 Mins",
+              "price": 40.0,
+              "currency": "USD"
+            },
+            {
+              "duration": "60 Mins",
+              "price": 60.0,
+              "currency": "USD"
+            }
+          ]
+        },
+        {
+          "service_id": "hns-3",
+          "name": "Back Bliss Ritual",
+          "subtitle": "Bliss Full Back",
+          "description": "Indulge in a luxurious back treatment that blends gentle exfoliation with a soothing back and shoulder massage. This rejuvenating experience softens and hydrates the skin while easing away built-up tension, leaving you relaxed, refreshed, and glowing from within.",
+          "pricing": [
+            {
+              "duration": "30 Mins",
+              "price": 40.0,
+              "currency": "USD"
+            },
+            {
+              "duration": "60 Mins",
+              "price": 60.0,
+              "currency": "USD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category_name": "BODY WRAP",
+      "services": [
+        {
+          "service_id": "bw-1",
+          "name": "Herbal Honey Wrap",
+          "subtitle": "Sri Lankan Ritual",
+          "description": "An ultimate Sri Lankan ritual designed to nourish your skin and awaken your senses. This treatment uses pure honey- celebrated for its natural moisturizing and healing properties—to soften and hydrate the skin. Wrapped in warmth and comfort, the experience ends with a refreshing herbal body lotion, leaving your skin silky smooth and your body deeply renewed.",
+          "pricing": [
+            {
+              "duration": "60 Mins",
+              "price": 50.0,
+              "currency": "USD"
+            }
+          ]
+        },
+        {
+          "service_id": "bw-2",
+          "name": "Earth Embrace",
+          "subtitle": "Moisturizing Cocoon Wrap",
+          "description": "A deeply nourishing and detoxifying full-body treatment. A rich herbal blend infused with clay is gently applied to your skin and wrapped to draw out impurities while replenishing vital minerals. After a warm shower, a soothing body lotion is applied, leaving your skin refreshed, hydrated, and beautifully revitalized.",
+          "pricing": [
+            {
+              "duration": "60 Mins",
+              "price": 50.0,
+              "currency": "USD"
+            }
+          ]
+        },
+        {
+          "service_id": "bw-3",
+          "name": "Aloe Renewal Wrap",
+          "subtitle": "Aloe Vera Wrap (special for sun Burn)",
+          "description": "A gentle exfoliation treatment using soothing aloe vera to refresh and soften your skin. This scrub removes dead cells while calming and hydrating, leaving your skin smooth, radiant, and naturally revitalized.",
+          "pricing": [
+            {
+              "duration": "60 Mins",
+              "price": 50.0,
+              "currency": "USD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category_name": "THENDRAL TOUCH POLISH",
+      "services": [
+        {
+          "service_id": "ttp-1",
+          "name": "Sea Glow Polish",
+          "subtitle": "Revitalizing Ocean Glow",
+          "description": "Refresh and awaken your skin with this invigorating treatment. A gentle exfoliation using sea salt and essential oils removes impurities and boosts circulation. After a warm shower, a hydrating body lotion is applied, leaving your skin silky smooth and glowing an ideal prep for a deeper, longer-lasting sun tan.",
+          "pricing": [
+            {
+              "duration": "60 Mins",
+              "price": 50.0,
+              "currency": "USD"
+            }
+          ]
+        },
+        {
+          "service_id": "ttp-2",
+          "name": "Herbal Harmony Buff",
+          "subtitle": "Moisturizing Herbal Body Brush",
+          "description": "A refreshing treatment where specially blended herbs combine with an exfoliating gel to cleanse and invigorate your skin. After a soothing shower, a gentle aromatic body lotion is applied to rehydrate and leave your skin soft, smooth, and beautifully refreshed.",
+          "pricing": [
+            {
+              "duration": "60 Mins",
+              "price": 50.0,
+              "currency": "USD"
+            }
+          ]
+        },
+        {
+          "service_id": "ttp-3",
+          "name": "Coconut Sandalwood Silk",
+          "subtitle": "Sandalwood & Coconut Body Brush",
+          "description": "Experience the natural cleansing and conditioning power of locally harvested coconut. This gentle body brushing exfoliates and softens your skin, promoting circulation and renewal. After a refreshing shower, a silky body lotion is applied, leaving your skin beautifully smooth and completely revitalized.",
+          "pricing": [
+            {
+              "duration": "60 Mins",
+              "price": 50.0,
+              "currency": "USD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category_name": "SKIN BY THENDRAL",
+      "services": [
+        {
+          "service_id": "sbt-1",
+          "name": "Pure Radiance Facial",
+          "subtitle": "Deep Cleansing Facial",
+          "description": "Experience a thorough cleanse that revitalizes your skin and restores a healthy glow. Our skilled therapist gently massages your face to soothe and relax while drawing out impurities. The treatment finishes with personalized moisturizer tailored to nourish your skin's unique needs, leaving you refreshed and radiant.",
+          "pricing": [
+            {
+              "duration": "60 Mins",
+              "price": 60.0,
+              "currency": "USD"
+            }
+          ]
+        },
+        {
+          "service_id": "sbt-2",
+          "name": "Glow On The Go",
+          "subtitle": "Quick Glow Facial",
+          "description": "Perfect for a refreshing pick-me-up or an introduction to facial care. This express treatment includes gentle exfoliation, deep cleansing, hydration, and a soothing facial massage. Leaves your skin smooth, radiant, and glowing in no time.",
+          "pricing": [
+            {
+              "duration": "30 Mins",
+              "price": 40.0,
+              "currency": "USD"
+            }
+          ]
+        },
+        {
+          "service_id": "sbt-3",
+          "name": "Nature's Touch",
+          "subtitle": "Natural Facial",
+          "description": "Using 100% fresh, natural ingredients specially prepared for your skin, this revitalizing facial nourishes and moisturizes deeply. Experience the pure essence of nature as your skin is left feeling fresh, smooth, and beautifully radiant. A truly unmissable treat for natural glow and wellness.",
+          "pricing": [
+            {
+              "duration": "60 Mins",
+              "price": 60.0,
+              "currency": "USD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category_name": "FOOTPRINTS OF CALM",
+      "services": [
+        {
+          "service_id": "foc-1",
+          "name": "Sole Harmony",
+          "subtitle": "Reflexology (Feet Only)",
+          "description": "Rebalance your inner harmony and soothe away tension with this therapeutic foot treatment. By stimulating reflex zones connected to your entire body, reflexology helps restore natural energy flow, uplift your senses, and promote deep relaxation. Your feet are the key to your inner well-being.",
+          "pricing": [
+            {
+              "duration": "40 Mins",
+              "price": 50.0,
+              "currency": "USD"
+            }
+          ]
+        },
+        {
+          "service_id": "foc-2",
+          "name": "Feet First Freshener",
+          "subtitle": "Foot Refresher",
+          "description": "A soothing treatment designed to detoxify, re-energize, and revive tired feet. Perfect after a long day, this quick refresh will leave your feet feeling light, relaxed, and ready to go.",
+          "pricing": [
+            {
+              "duration": "30 Mins",
+              "price": 40.0,
+              "currency": "USD"
+            }
+          ]
+        },
+        {
+          "service_id": "foc-3",
+          "name": "Thai Foot Revival",
+          "subtitle": "Thai Foot & Leg Healer",
+          "description": "This revitalizing treatment begins with an exfoliating scrub, followed by deep stretching and massage from toes to knees. Designed to stimulate blood and lymph circulation, it helps reduce swelling, ease fatigue, and leave your legs and feet feeling light, refreshed, and re-energized.",
+          "pricing": [
+            {
+              "duration": "60 Mins",
+              "price": 60.0,
+              "currency": "USD"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "The above rates are subject to 10% service charge and applicable government taxes.",
+  "contact": {
+    "website": "www.uppuvelibeach.com",
+    "instagram": "@Uppuvelibeachbydsk"
+  }
+}

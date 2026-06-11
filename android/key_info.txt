@@ -1,0 +1,18 @@
+﻿Alias name: upload
+Creation date: [REDACTED]
+Entry type: PrivateKeyEntry
+Certificate chain length: 1
+Certificate[1]:
+Owner: CN=Uppuveli Hotel, OU=Mobile App, O=Uppuveli, L=Trincomalee, ST=Eastern, C=LK
+Issuer: CN=Uppuveli Hotel, OU=Mobile App, O=Uppuveli, L=Trincomalee, ST=Eastern, C=LK
+Serial number: [REDACTED]
+Valid from: [REDACTED] until: [REDACTED]
+Certificate fingerprints:
+	 SHA1: [REDACTED - Generate your own keystore]
+	 SHA256: [REDACTED - Generate your own keystore]
+Signature algorithm name: SHA384withRSA
+Subject Public Key Algorithm: 2048-bit RSA key
+Version: 3
+
+NOTE: The new development team must generate their own upload-keystore.jks file.
+See CONFIGURATION_GUIDE.md for instructions.

@@ -1,0 +1,31 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "uppuveli-hotel-app",
+          "appId": "1:98005017484:android:2eea3f73d6dfaac1daaca9",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "uppuveli-hotel-app",
+          "configurations": {
+            "android": "1:98005017484:android:2eea3f73d6dfaac1daaca9",
+            "ios": "1:98005017484:ios:c09160ae7c3d08bddaaca9",
+            "macos": "YOUR_MACOS_APP_ID",
+            "web": "YOUR_WEB_APP_ID",
+            "windows": "YOUR_WINDOWS_APP_ID"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}

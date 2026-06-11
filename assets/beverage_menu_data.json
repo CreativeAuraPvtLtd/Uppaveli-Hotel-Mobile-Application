@@ -1,0 +1,790 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "title": "APPERATIEF",
+      "serving_size": "50 ML",
+      "items": [
+        {
+          "name": "Martini Bianco",
+          "price": 650.0
+        },
+        {
+          "name": "Martini Rosso",
+          "price": 650.0
+        },
+        {
+          "name": "Martini Dry",
+          "price": 650.0
+        },
+        {
+          "name": "Ricard",
+          "price": 1900.0
+        },
+        {
+          "name": "Pernod",
+          "price": 1900.0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "SHERY & PORT",
+      "serving_size": "50 ML",
+      "items": [
+        {
+          "name": "Cockburns ruby",
+          "price": 1150.0
+        },
+        {
+          "name": "Cockburns tawny",
+          "price": 1150.0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "WHISKY",
+      "serving_size": "25 ML",
+      "subcategories": [
+        {
+          "name": "PREMIUM",
+          "items": [
+            {
+              "name": "Glenlivert",
+              "price": 2800.0
+            },
+            {
+              "name": "Glenfiddish 12y",
+              "price": 2475.0
+            },
+            {
+              "name": "Aberfieldy",
+              "price": 2350.0
+            },
+            {
+              "name": "Monkey shoulder",
+              "price": 2200.0
+            },
+            {
+              "name": "Chivas regals",
+              "price": 2100.0
+            },
+            {
+              "name": "Markers Mark",
+              "price": 1790.0
+            }
+          ]
+        },
+        {
+          "name": "REGULAR",
+          "items": [
+            {
+              "name": "Ballantines",
+              "price": 1300.0
+            },
+            {
+              "name": "JIM beam",
+              "price": 1150.0
+            },
+            {
+              "name": "Canadian club",
+              "price": 1200.0
+            },
+            {
+              "name": "Jameson",
+              "price": 1650.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "GIN",
+      "serving_size": "25 ML",
+      "items": [
+        {
+          "name": "Beefeater",
+          "price": 1300.0
+        },
+        {
+          "name": "Bombay sapphire",
+          "price": 1250.0
+        },
+        {
+          "name": "Hendricks",
+          "price": 2150.0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "VODKA",
+      "serving_size": "25 ML",
+      "items": [
+        {
+          "name": "Sky vodka",
+          "price": 1050.0
+        },
+        {
+          "name": "Absolut",
+          "price": 1300.0
+        },
+        {
+          "name": "Gray goose",
+          "price": 1990.0
+        },
+        {
+          "name": "Belvedere",
+          "price": 2650.0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "RUM",
+      "serving_size": "25 ML",
+      "items": [
+        {
+          "name": "Bacardi black",
+          "price": 850.0
+        },
+        {
+          "name": "Havana club",
+          "price": 1250.0
+        },
+        {
+          "name": "Malibu",
+          "price": 1350.0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "BRANDY",
+      "serving_size": "25 ML",
+      "items": [
+        {
+          "name": "Hennassy VSOP",
+          "price": 4650.0
+        },
+        {
+          "name": "Hennassy VS",
+          "price": 2790.0
+        },
+        {
+          "name": "Remy martin VSOP",
+          "price": 3200.0
+        },
+        {
+          "name": "Martell VS",
+          "price": 2400.0
+        },
+        {
+          "name": "St remy VSOP",
+          "price": 1250.0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "LIQUEURS",
+      "serving_size": "25 ML",
+      "items": [
+        {
+          "name": "Amarulla",
+          "price": 1300.0
+        },
+        {
+          "name": "Triple sec",
+          "price": 1500.0
+        },
+        {
+          "name": "Cointreau",
+          "price": 1790.0
+        },
+        {
+          "name": "Amaretto",
+          "price": 1050.0
+        },
+        {
+          "name": "Blue curacao",
+          "price": 1300.0
+        },
+        {
+          "name": "Kahlua",
+          "price": 1300.0
+        },
+        {
+          "name": "Creme de melon",
+          "price": 1300.0
+        },
+        {
+          "name": "Peach liqueur",
+          "price": 1300.0
+        },
+        {
+          "name": "Cherry brandy",
+          "price": 1050.0
+        },
+        {
+          "name": "Crème de cassis",
+          "price": 990.0
+        },
+        {
+          "name": "Creme de banana",
+          "price": 990.0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "OTHER SPIRIT",
+      "serving_size": "25 ML",
+      "items": [
+        {
+          "name": "Grapa",
+          "price": 1050.0
+        },
+        {
+          "name": "Tequila",
+          "price": 1050.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "SRI LANKAN ARRACK",
+      "serving_size": "25 ML",
+      "items": [
+        {
+          "name": "Old arrack",
+          "price": 750.0
+        },
+        {
+          "name": "Old reserve 34",
+          "price": 850.0
+        },
+        {
+          "name": "Old reserve 47",
+          "price": 1300.0
+        },
+        {
+          "name": "D D arrack",
+          "price": 750.0
+        },
+        {
+          "name": "Vat 9",
+          "price": 900.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "LOCAL SPIRIT",
+      "serving_size": "50 ML",
+      "items": [
+        {
+          "name": "V & A gold premium",
+          "price": 1300.0
+        },
+        {
+          "name": "Old keg",
+          "price": 900.0
+        },
+        {
+          "name": "Rockland dry gin",
+          "price": 950.0
+        },
+        {
+          "name": "Ascot gin",
+          "price": 950.0
+        },
+        {
+          "name": "Ascot pink gin",
+          "price": 1000.0
+        },
+        {
+          "name": "Rockland white rum",
+          "price": 950.0
+        },
+        {
+          "name": "Rockland red rum",
+          "price": 950.0
+        },
+        {
+          "name": "Eristoff vodka",
+          "price": 900.0
+        },
+        {
+          "name": "Keroff vodka",
+          "price": 900.0
+        },
+        {
+          "name": "Ritz brandy",
+          "price": 850.0
+        },
+        {
+          "name": "Napoleon brandy",
+          "price": 900.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "BEERS",
+      "serving_size": null,
+      "subcategories": [
+        {
+          "name": "Draught (330ml)",
+          "items": [
+            {
+              "name": "Lion larger",
+              "price": 950.0
+            }
+          ]
+        },
+        {
+          "name": "Canned beers (330ml)",
+          "items": [
+            {
+              "name": "Carlsberg pilsner",
+              "price": 950.0
+            },
+            {
+              "name": "Lion larger",
+              "price": 950.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "INTERNATIONAL COCKTAILS",
+      "serving_size": null,
+      "items": [
+        {
+          "name": "Pina Colada",
+          "price": 1950.0,
+          "ingredients": "White rum/ Coconut milk/ Pineapple juice/ Fresh cream"
+        },
+        {
+          "name": "Cosmopolitan",
+          "price": 1050.0,
+          "ingredients": "Vodka rum/ lime juice/ Fresh cream/ Coco rum"
+        },
+        {
+          "name": "Margarita",
+          "price": 2520.0,
+          "ingredients": "Tequila/ Triple sec/ Lime juice"
+        },
+        {
+          "name": "Blue Margarita",
+          "price": 2520.0,
+          "ingredients": "Tequila/ Blue curacao/ Lime juice"
+        },
+        {
+          "name": "Blue Lagoon",
+          "price": 2490.0,
+          "ingredients": "Vodka/ Blue curacao/ Lime juice/ Sprite"
+        },
+        {
+          "name": "Tom Collins",
+          "price": 1750.0,
+          "ingredients": "Gin/ Lime juice/ Sugar syrup/ Soda"
+        },
+        {
+          "name": "Daiquiri",
+          "price": 1250.0,
+          "ingredients": "White rum/ Lime juice/ Sugar syrup"
+        },
+        {
+          "name": "Dry Martini",
+          "price": 1650.0,
+          "ingredients": "Gin/ Dry vermouth/ Olive's in the drink"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "SHOOTERS",
+      "serving_size": null,
+      "items": [
+        {
+          "name": "B-52",
+          "price": 4750.0,
+          "ingredients": "Kahlua/ Baileys/ Cointreau"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "SIGNATURE COCKTAILS",
+      "serving_size": null,
+      "items": [
+        {
+          "name": "Arrack Special",
+          "price": 1190.0,
+          "ingredients": "Arrack/ Coconut cream/ Milk/ Fresh cream"
+        },
+        {
+          "name": "Summer Sunset Express",
+          "price": 1050.0,
+          "ingredients": "Arrack/ Grenadine/ Pineapple/ Orange/ Syrup/ Lime juice"
+        },
+        {
+          "name": "UP 2024",
+          "price": 3350.0,
+          "ingredients": "Vodka/ Coconut liquor/ Pineapple/ Fresh pineapple juice"
+        },
+        {
+          "name": "Mama Smith's Breeze",
+          "price": 2650.0,
+          "ingredients": "Vodka/ Peach schnapps/ Cranberry juice/ Lime/ Fresh juice"
+        },
+        {
+          "name": "Arrack Cooler",
+          "price": 2500.0,
+          "ingredients": "Arrack/ Sprite/ Lime juice/ Ginger"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "MOCKTAILS",
+      "serving_size": null,
+      "items": [
+        {
+          "name": "Coconut Melon Lemonade",
+          "price": 990.0,
+          "ingredients": "Melon syrup/ Soda water/ Orange"
+        },
+        {
+          "name": "Cranberry Mint Mojito",
+          "price": 990.0,
+          "ingredients": "Cranberry juice/ Cocktail syrup/ Soda water"
+        },
+        {
+          "name": "Shirley Temple",
+          "price": 990.0,
+          "ingredients": "Sprite/ Red bull/ Grenadine syrup"
+        },
+        {
+          "name": "Virgin Mojito",
+          "price": 990.0,
+          "ingredients": "Lime juice/ Soda water/ Sugar rum/ Sprite"
+        },
+        {
+          "name": "Virgin Pina Colada",
+          "price": 990.0,
+          "ingredients": "Pineapple juice/ Coconut milk/ Fresh"
+        },
+        {
+          "name": "Banana Berry Blast",
+          "price": 1150.0,
+          "ingredients": "Fresh blended juice/ Fresh juice/ Cocktail red syrup"
+        },
+        {
+          "name": "Cinderella Colada",
+          "price": 990.0,
+          "ingredients": "Fresh pineapple/ Fresh soda water/ Red syrup/ Milk"
+        },
+        {
+          "name": "Red Raspberry Passion",
+          "price": 1050.0,
+          "ingredients": "Strawberry/ Soda juice/ Pineapple juice/ Sprite"
+        },
+        {
+          "name": "Spicy Breeze",
+          "price": 990.0,
+          "ingredients": "Pineapple juice/ Orange/ Syrup/ Fresh juice"
+        },
+        {
+          "name": "Pina Cool Tea",
+          "price": 990.0,
+          "ingredients": "Ice limo juice/ Fresh milk/ Pineapple"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "AEREATED WATER",
+      "serving_size": null,
+      "items": [
+        {
+          "name": "Coca cola",
+          "price": 390.0
+        },
+        {
+          "name": "Sprite",
+          "price": 390.0
+        },
+        {
+          "name": "Fanta",
+          "price": 390.0
+        },
+        {
+          "name": "Soda",
+          "price": 390.0
+        },
+        {
+          "name": "Tonic",
+          "price": 390.0
+        },
+        {
+          "name": "Ginger Ale",
+          "price": 390.0
+        },
+        {
+          "name": "Coke Zero",
+          "price": 460.0
+        },
+        {
+          "name": "Old Speckled Hen (330ml)",
+          "price": 650.0
+        },
+        {
+          "name": "Old Speckled Hen (625ml)",
+          "price": 950.0
+        },
+        {
+          "name": "Schweppes (750 ml)",
+          "price": 2800.0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "STILL WATER",
+      "serving_size": null,
+      "items": [
+        {
+          "name": "Old Aqua (625 ml)",
+          "price": 780.0
+        },
+        {
+          "name": "Old Aqua (330 ml)",
+          "price": 550.0
+        },
+        {
+          "name": "Mineral Water (500ml)",
+          "price": 190.0
+        },
+        {
+          "name": "Mineral Water (1000ml)",
+          "price": 380.0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "ENERGY DRINK",
+      "serving_size": null,
+      "items": [
+        {
+          "name": "Redbull",
+          "price": 770.0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "FRESH JUICES",
+      "serving_size": null,
+      "items": [
+        {
+          "name": "Lime Cordial",
+          "price": 690.0
+        },
+        {
+          "name": "Lime",
+          "price": 850.0
+        },
+        {
+          "name": "Lime Mint",
+          "price": 950.0
+        },
+        {
+          "name": "Mango (Seasonal)",
+          "price": 950.0
+        },
+        {
+          "name": "Orange",
+          "price": 850.0
+        },
+        {
+          "name": "Pineapple",
+          "price": 850.0
+        },
+        {
+          "name": "Watermelon",
+          "price": 850.0
+        },
+        {
+          "name": "Passion Fruit Juice",
+          "price": 890.0
+        },
+        {
+          "name": "Banana",
+          "price": 890.0
+        },
+        {
+          "name": "Mixed Fruit",
+          "price": 950.0
+        },
+        {
+          "name": "Avocado with ice cream",
+          "price": 1100.0
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "HOT DRINK",
+      "serving_size": null,
+      "items": [
+        {
+          "name": "Tea",
+          "price": 350.0
+        },
+        {
+          "name": "Coffee",
+          "price": 310.0
+        },
+        {
+          "name": "Hot Chocolate",
+          "price": 450.0
+        },
+        {
+          "name": "Cappuccino",
+          "price": 950.0
+        },
+        {
+          "name": "Caramel Latte",
+          "price": 950.0
+        },
+        {
+          "name": "Espresso Single",
+          "price": 750.0
+        },
+        {
+          "name": "Espresso Double",
+          "price": 950.0
+        },
+        {
+          "name": "Coffee Americano",
+          "price": 750.0
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "COLD DRINK",
+      "serving_size": null,
+      "subcategories": [
+        {
+          "name": "Milk Shake",
+          "items": [
+            {
+              "name": "Chocolate",
+              "price": 1300.0
+            },
+            {
+              "name": "Strawberry",
+              "price": 1300.0
+            },
+            {
+              "name": "Watermelon",
+              "price": 1300.0
+            },
+            {
+              "name": "Mango",
+              "price": 1300.0
+            },
+            {
+              "name": "Banana",
+              "price": 1300.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "SMOOTHIES",
+      "serving_size": null,
+      "subcategories": [
+        {
+          "name": "Large",
+          "items": [
+            {
+              "name": "Mango",
+              "price": 1450.0
+            },
+            {
+              "name": "Banana",
+              "price": 1450.0
+            },
+            {
+              "name": "Watermelon",
+              "price": 1450.0
+            },
+            {
+              "name": "Pineapple",
+              "price": 1450.0
+            },
+            {
+              "name": "Orange",
+              "price": 1450.0
+            }
+          ]
+        },
+        {
+          "name": "Medium",
+          "items": [
+            {
+              "name": "Papaya Passion",
+              "price": 1150.0
+            },
+            {
+              "name": "Mixed Berry",
+              "price": 1150.0
+            },
+            {
+              "name": "Strawberry",
+              "price": 1150.0
+            },
+            {
+              "name": "Melon",
+              "price": 1400.0
+            }
+          ]
+        },
+        {
+          "name": "Fruit",
+          "items": [
+            {
+              "name": "Mango",
+              "price": 1100.0
+            },
+            {
+              "name": "Pineapple",
+              "price": 1100.0
+            },
+            {
+              "name": "Papaya",
+              "price": 1100.0
+            },
+            {
+              "name": "Banana",
+              "price": 1100.0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "ALL PRICES ARE IN LKR AND SUBJECT TO AN ADDITIONAL 10% SERVICE CHARGE AND APPLICABLE GOVERNMENT TAXES."
+}

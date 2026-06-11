@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "98005017484",
+    "project_id": "uppuveli-hotel-app",
+    "storage_bucket": "uppuveli-hotel-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:98005017484:android:2eea3f73d6dfaac1daaca9",
+        "android_client_info": {
+          "package_name": "com.uppuveli.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "98005017484-57fcsad0re2sker2b9g3jo73t5u1u87c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.uppuveli.app",
+            "certificate_hash": "bcafd559d7303418d9c2aeb309e6049adf2b6db3"
+          }
+        },
+        {
+          "client_id": "98005017484-gotmujdi6rduaqfufvd1tmbakv9bhbku.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.uppuveli.app",
+            "certificate_hash": "6eb63efa21d6e191ed39fdb1f726715de79d6c80"
+          }
+        },
+        {
+          "client_id": "98005017484-qq2vq75oogomdjhfrq841d8s0i4el8hb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_cS7tVotayOon2KA83oISGqrOk4MX-DY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "98005017484-qq2vq75oogomdjhfrq841d8s0i4el8hb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "98005017484-elsuhnd81305ebllqmtc8qsq4a5ni0po.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.uppuveli.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

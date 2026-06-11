@@ -1,0 +1,89 @@
+name: uppuveli
+description: "Uppuveli Beach Hotel mobile application."
+publish_to: 'none'
+version: 1.0.7+15
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.2.0
+
+  firebase_core: ^4.4.0
+  cloud_firestore: ^6.1.2
+  firebase_auth: ^6.1.4
+  firebase_storage: ^13.0.6
+  firebase_messaging: ^16.1.1
+  firebase_app_check: ^0.4.1+4
+
+  cached_network_image: ^3.3.0
+  shared_preferences: ^2.5.4
+  shimmer: ^3.0.0
+  connectivity_plus: ^5.0.2
+
+  google_sign_in: ^6.2.1
+  sign_in_with_apple: ^6.1.1
+  crypto: ^3.0.3
+  image_picker: ^1.1.2
+  share_plus: ^10.1.0
+
+  flutter_animate: ^4.5.0
+  google_fonts: ^7.0.0
+  lottie: ^3.0.0
+
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  flutter_inappwebview: ^6.1.5
+  url_launcher: ^6.3.2
+  intl: ^0.20.2
+  package_info_plus: ^8.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.7
+  riverpod_generator: ^2.3.9
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/Facilities/
+    - assets/icons/
+    - assets/logo.png
+    - assets/Uppuveli-Beach-wlogo.png
+    - assets/505421028_17887587459279928_4706596171926209318_n.jpg
+    - assets/572780923_17903751510279928_2708741254561909136_n.jpg
+    - assets/background1.png
+    - assets/splash_bg_new.jpg
+    - assets/Breeze-Bliss-03.jpg
+    - assets/rooms/
+    - assets/images/gym/
+    - assets/beverage_menu_data.json
+    - assets/spa_menu_data.json
+    - assets/uppuveli_menu.json
+    - assets/van.jpeg
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logoNew.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/logoNew.png"
+  min_sdk_android: 21
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: "assets/logoNew.png"
+  android_12:
+    image: "assets/logoNew.png"
+    color: "#FFFFFF"
