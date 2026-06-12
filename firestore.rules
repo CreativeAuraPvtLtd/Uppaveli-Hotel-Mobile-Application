@@ -72,7 +72,8 @@ service cloud.firestore {
       allow create: if isSignedIn() && 
                        request.resource.data.userId == request.auth.uid &&
                        request.resource.data.createdAt == request.time;
-      allow update: if isOwner(resource.data.userId) || isAdmin();
+      allow update: if (isOwner(resource.data.userId) &&
+                        request.resource.data.userId == resource.data.userId) || isAdmin();
       allow delete: if isOwner(resource.data.userId) || isAdmin();
     }
 
@@ -117,7 +118,11 @@ service cloud.firestore {
     }
 
     match /user_tokens/{tokenId} {
-      allow read, write: if true;
+      // Read/cleanup happens only in Cloud Functions via the Admin SDK,
+      // which bypasses these rules. Clients may only register a token.
+      allow read: if false;
+      allow create, update: if request.resource.data.token is string;
+      allow delete: if false;
     }
 
     match /mail/{emailId} {
