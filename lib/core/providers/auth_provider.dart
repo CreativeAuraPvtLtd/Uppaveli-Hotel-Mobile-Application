@@ -241,13 +241,13 @@ class AuthNotifier extends StateNotifier<AuthState> {
         .join();
   }
 
-  /// Returns the SHA256 hash of [rawNonce], base64url-encoded without padding.
-  /// Apple expects this in the authorization request; Firebase expects the raw
-  /// nonce and hashes it itself to verify the ID token.
-  String _sha256Base64UrlNonce(String rawNonce) {
+  /// Returns the SHA256 hash of [rawNonce] as a lowercase hex string.
+  /// Firebase verifies the ID token by hex-encoding its own SHA256 of the raw
+  /// nonce, so the nonce sent to Apple must be hex — not base64url.
+  String _sha256Hex(String rawNonce) {
     final bytes = utf8.encode(rawNonce);
     final digest = sha256.convert(bytes);
-    return base64Url.encode(digest.bytes).replaceAll('=', '');
+    return digest.toString();
   }
 
   /// Sign in with Apple
@@ -328,7 +328,7 @@ class AuthNotifier extends StateNotifier<AuthState> {
   Future<void> _signInWithAppleNative() async {
     try {
       final rawNonce = _generateNonce();
-      final hashedNonce = _sha256Base64UrlNonce(rawNonce);
+      final hashedNonce = _sha256Hex(rawNonce);
 
       final credential = await SignInWithApple.getAppleIDCredential(
         scopes: [
