@@ -44,13 +44,13 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'YOUR_WEB_API_KEY',
-    appId: 'YOUR_WEB_APP_ID',
-    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
-    projectId: 'YOUR_FIREBASE_PROJECT_ID',
-    authDomain: 'YOUR_PROJECT_ID.firebaseapp.com',
-    storageBucket: 'YOUR_PROJECT_ID.firebasestorage.app',
-    measurementId: 'YOUR_MEASUREMENT_ID',
+    apiKey: 'AIzaSyDXlgNOvIoKR8x-z0joF_7kIZvLA1-Nm8Y',
+    appId: '1:98005017484:web:3f3e1cba9f82601adaaca9',
+    messagingSenderId: '98005017484',
+    projectId: 'uppuveli-hotel-app',
+    authDomain: 'uppuveli-hotel-app.firebaseapp.com',
+    storageBucket: 'uppuveli-hotel-app.firebasestorage.app',
+    measurementId: 'G-CH85M6CNK8',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
